@@ -1,0 +1,52 @@
+{
+  "slug": "lais-felix",
+  "estilo": "moderno-vibrante",
+  "nome": "Clínica Estética Laís Félix",
+  "cidade": "Varginha, MG",
+  "whatsapp": "5535997318778",
+  "google": {
+    "nota": 4.8,
+    "avaliacoes": 55,
+    "link": "https://maps.google.com/maps?cid=3839062504540774849"
+  },
+  "endereco": "R. Alberto Cabre, 316 - Vila Pinto",
+  "horarios": [
+    {
+      "dias": "Segunda a sexta",
+      "horas": "7h às 21h"
+    },
+    {
+      "dias": "Sábado",
+      "horas": "8h às 15h"
+    }
+  ],
+  "tratamentos": [
+    {
+      "nome": "Lavieen",
+      "descricao": "Laser para manchas, poros e viço."
+    },
+    {
+      "nome": "Toxina botulínica",
+      "descricao": "Suaviza as linhas de expressão."
+    },
+    {
+      "nome": "Preenchimento facial",
+      "descricao": "Contorno e volume planejados."
+    },
+    {
+      "nome": "Remoção de tatuagem",
+      "descricao": "Clareamento gradual."
+    },
+    {
+      "nome": "Criolipólise",
+      "descricao": "Redução de gordura pelo frio."
+    },
+    {
+      "nome": "Drenagem linfática",
+      "descricao": "Reduz o inchaço."
+    }
+  ],
+  "fotos": {
+    "hero": null
+  }
+}

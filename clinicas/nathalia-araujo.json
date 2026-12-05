@@ -1,0 +1,41 @@
+{
+  "slug": "nathalia-araujo",
+  "estilo": "clean-luxo",
+  "nome": "Dra. Nathalia Araújo",
+  "cidade": "Poços de Caldas, MG",
+  "whatsapp": "5535997021813",
+  "google": {
+    "nota": 5,
+    "avaliacoes": 5,
+    "link": "https://maps.google.com/maps?cid=10018047475345528042"
+  },
+  "endereco": "Av. Gentil Messias, 240 - Sala 112 - Vila Cruz",
+  "horarios": [
+    {
+      "dias": "Segunda a sábado",
+      "horas": "9h às 18h"
+    }
+  ],
+  "tratamentos": [
+    {
+      "nome": "Toxina botulínica",
+      "descricao": "Suaviza as linhas de expressão."
+    },
+    {
+      "nome": "Preenchimento labial",
+      "descricao": "Contorno e volume para os lábios."
+    },
+    {
+      "nome": "Bioestimulador de colágeno",
+      "descricao": "Mais firmeza para a pele."
+    },
+    {
+      "nome": "Ultraformer",
+      "descricao": "Tratamento da flacidez sem cirurgia."
+    }
+  ],
+  "fotos": {
+    "hero": null
+  },
+  "tipo": "Harmonização facial"
+}

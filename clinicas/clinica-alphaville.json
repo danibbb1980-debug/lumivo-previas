@@ -1,0 +1,49 @@
+{
+  "slug": "clinica-alphaville",
+  "estilo": "dark-premium",
+  "nome": "Clínica Alphaville",
+  "cidade": "Varginha, MG",
+  "whatsapp": "5535997517754",
+  "google": {
+    "nota": 5,
+    "avaliacoes": 62,
+    "link": "https://maps.google.com/maps?cid=14035175368179399646"
+  },
+  "endereco": "R. Pres. Artur Bernardes, 240 - Vila Pinto",
+  "horarios": [
+    {
+      "dias": "Segunda a sexta",
+      "horas": "9h às 19h"
+    }
+  ],
+  "tratamentos": [
+    {
+      "nome": "Harmonização facial",
+      "descricao": "Equilíbrio e naturalidade para o rosto."
+    },
+    {
+      "nome": "Toxina botulínica",
+      "descricao": "Suaviza as linhas de expressão."
+    },
+    {
+      "nome": "Bioestimuladores de colágeno",
+      "descricao": "Mais firmeza para a pele."
+    },
+    {
+      "nome": "Ultrassom microfocado",
+      "descricao": "Lifting sem cirurgia."
+    },
+    {
+      "nome": "Depilação a laser",
+      "descricao": "Praticidade no dia a dia."
+    },
+    {
+      "nome": "Criolipólise e drenagem",
+      "descricao": "Cuidados para o corpo."
+    }
+  ],
+  "fotos": {
+    "hero": null
+  },
+  "tipo": "Harmonização e estética facial e corporal"
+}

@@ -1,0 +1,38 @@
+{
+  "slug": "elen-botelho",
+  "estilo": "clean-luxo",
+  "nome": "Elen Botelho",
+  "cidade": "Espírito Santo do Pinhal, SP",
+  "whatsapp": "5519994374732",
+  "google": {
+    "nota": 5,
+    "avaliacoes": 43,
+    "link": "https://maps.google.com/maps?cid=2789471833109441513"
+  },
+  "endereco": "R. Dr. Acrísio, 19 - Centro",
+  "horarios": [
+    {
+      "dias": "Segunda a sexta",
+      "horas": "9h às 18h"
+    }
+  ],
+  "tratamentos": [
+    {
+      "nome": "Método EBskin",
+      "descricao": "Protocolo exclusivo para melasma e manchas."
+    },
+    {
+      "nome": "Tratamento de manchas",
+      "descricao": "Pele mais uniforme."
+    },
+    {
+      "nome": "Estética corporal",
+      "descricao": "Procedimentos modernos para o corpo."
+    }
+  ],
+  "fotos": {
+    "hero": null
+  },
+  "tipo": "Especialista em melasma",
+  "promessa": "Protocolos personalizados para melasma e manchas, com o método exclusivo EBskin."
+}

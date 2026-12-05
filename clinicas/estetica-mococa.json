@@ -1,0 +1,46 @@
+{
+  "slug": "estetica-mococa",
+  "estilo": "moderno-vibrante",
+  "nome": "Esteticá Centro Estético",
+  "cidade": "Mococa, SP",
+  "whatsapp": "5519992967446",
+  "google": {
+    "nota": 5,
+    "avaliacoes": 39,
+    "link": "https://maps.google.com/maps?cid=13242999942832025171"
+  },
+  "endereco": "R. Cel. José Pereira Lima, 1644 - Sala 12 - Centro",
+  "horarios": [
+    {
+      "dias": "Segunda a sexta",
+      "horas": "8h às 19h"
+    },
+    {
+      "dias": "Sábado",
+      "horas": "8h às 12h"
+    }
+  ],
+  "tratamentos": [
+    {
+      "nome": "Pós-operatório de cirurgia plástica",
+      "descricao": "Recuperação com fisioterapia dermatofuncional."
+    },
+    {
+      "nome": "Pós-parto",
+      "descricao": "Cuidados para o corpo depois da gestação."
+    },
+    {
+      "nome": "Estética corporal",
+      "descricao": "Protocolos para o seu objetivo."
+    },
+    {
+      "nome": "Depilação a laser",
+      "descricao": "Praticidade no dia a dia."
+    }
+  ],
+  "fotos": {
+    "hero": null
+  },
+  "tipo": "Centro estético e pós-operatório",
+  "instagram": "@centro.esteticaa"
+}

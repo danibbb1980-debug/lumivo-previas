@@ -1,0 +1,45 @@
+{
+  "slug": "harmonize-laser",
+  "estilo": "moderno-vibrante",
+  "nome": "Harmonize Laser & Estética",
+  "cidade": "São João da Boa Vista, SP",
+  "whatsapp": "5519986069093",
+  "google": {
+    "nota": 5,
+    "avaliacoes": 30,
+    "link": "https://maps.google.com/maps?cid=718547028223299679"
+  },
+  "endereco": "R. Dr. Teófilo Ribeiro de Andrade, 869 - Centro",
+  "horarios": [
+    {
+      "dias": "Segunda a quinta",
+      "horas": "9h às 19h30"
+    },
+    {
+      "dias": "Sexta",
+      "horas": "9h às 17h"
+    },
+    {
+      "dias": "Sábado",
+      "horas": "9h às 15h"
+    }
+  ],
+  "tratamentos": [
+    {
+      "nome": "Depilação a laser",
+      "descricao": "Sessões práticas para todas as áreas do corpo."
+    },
+    {
+      "nome": "Tratamentos faciais",
+      "descricao": "Cuidados para cada tipo de pele."
+    },
+    {
+      "nome": "Tratamentos corporais",
+      "descricao": "Protocolos para o seu objetivo."
+    }
+  ],
+  "fotos": {
+    "hero": null
+  },
+  "instagram": "@harmonize.sjbv"
+}

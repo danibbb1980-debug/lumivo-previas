@@ -1,0 +1,41 @@
+{
+  "slug": "bella-derm",
+  "estilo": "moderno-vibrante",
+  "nome": "Bella Derm Biomedicina Estética",
+  "cidade": "Pouso Alegre, MG",
+  "whatsapp": "5535998405428",
+  "google": {
+    "nota": 5,
+    "avaliacoes": 149,
+    "link": "https://maps.google.com/maps?cid=10858399078711161751"
+  },
+  "endereco": "Rua Nylson Schmidt, 200 - Jardim Olímpico",
+  "horarios": [
+    {
+      "dias": "Segunda a quinta",
+      "horas": "10h às 19h30"
+    },
+    {
+      "dias": "Sexta",
+      "horas": "10h às 18h"
+    }
+  ],
+  "tratamentos": [
+    {
+      "nome": "Avaliação estética",
+      "descricao": "O primeiro passo para o seu plano."
+    },
+    {
+      "nome": "Tratamentos faciais",
+      "descricao": "Biomedicina estética para o rosto."
+    },
+    {
+      "nome": "Tratamentos corporais",
+      "descricao": "Protocolos para os seus objetivos."
+    }
+  ],
+  "fotos": {
+    "hero": null
+  },
+  "tipo": "Biomedicina estética"
+}

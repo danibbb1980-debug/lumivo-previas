@@ -1,0 +1,48 @@
+{
+  "slug": "soul-fine",
+  "estilo": "clean-luxo",
+  "nome": "Clínica Soul Fine",
+  "cidade": "Poços de Caldas, MG",
+  "whatsapp": "5535991348585",
+  "google": {
+    "nota": 5,
+    "avaliacoes": 26,
+    "link": "https://maps.google.com/maps?cid=8109770191339578746"
+  },
+  "endereco": "Av. Champagnat, 500 - Centro",
+  "horarios": [
+    {
+      "dias": "Segunda a sexta",
+      "horas": "9h às 20h"
+    },
+    {
+      "dias": "Sábado",
+      "horas": "9h às 14h"
+    }
+  ],
+  "tratamentos": [
+    {
+      "nome": "Harmonização facial",
+      "descricao": "Realce dos traços com naturalidade."
+    },
+    {
+      "nome": "Preenchimento labial",
+      "descricao": "Contorno e volume para os lábios."
+    },
+    {
+      "nome": "Toxina botulínica",
+      "descricao": "Suaviza as linhas de expressão."
+    },
+    {
+      "nome": "Tratamentos corporais",
+      "descricao": "Cuidados para o corpo."
+    },
+    {
+      "nome": "Cuidados com a pele",
+      "descricao": "Protocolos para uma pele saudável."
+    }
+  ],
+  "fotos": {
+    "hero": null
+  }
+}

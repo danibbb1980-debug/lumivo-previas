@@ -1,0 +1,50 @@
+{
+  "slug": "clinica-gold",
+  "estilo": "dark-premium",
+  "nome": "Clínica Gold",
+  "cidade": "Varginha, MG",
+  "whatsapp": "5535988028097",
+  "google": {
+    "nota": 5,
+    "avaliacoes": 33,
+    "link": "https://maps.google.com/maps?cid=3668669682161079833"
+  },
+  "endereco": "R. Miguel de Luca, 165 - Campos Elíseos",
+  "horarios": [
+    {
+      "dias": "Segunda a sexta",
+      "horas": "9h às 20h"
+    },
+    {
+      "dias": "Sábado",
+      "horas": "9h às 16h"
+    }
+  ],
+  "tratamentos": [
+    {
+      "nome": "Criolipólise",
+      "descricao": "Redução de gordura pelo frio."
+    },
+    {
+      "nome": "Pacote Seca Barriga",
+      "descricao": "Contorno da silhueta."
+    },
+    {
+      "nome": "Diástase Zero",
+      "descricao": "Tratamento para diástase abdominal."
+    },
+    {
+      "nome": "Drenagem e massagens",
+      "descricao": "Terapias manuais."
+    },
+    {
+      "nome": "Pós-parto",
+      "descricao": "Cuidados para a recuperação."
+    }
+  ],
+  "fotos": {
+    "hero": null
+  },
+  "tipo": "Estética facial e corporal",
+  "promessa": "Nove anos de experiência em tratamentos faciais e corporais personalizados."
+}

@@ -1,0 +1,44 @@
+{
+  "slug": "patricia-almeida",
+  "estilo": "moderno-vibrante",
+  "nome": "Patrícia Almeida Estética",
+  "cidade": "Mococa, SP",
+  "whatsapp": "5519994057060",
+  "google": {
+    "nota": 5,
+    "avaliacoes": 10,
+    "link": "https://maps.google.com/maps?cid=2084892247622439615"
+  },
+  "endereco": "R. Riachuelo, 743 - Centro",
+  "horarios": [
+    {
+      "dias": "Terça a sexta",
+      "horas": "8h às 20h"
+    }
+  ],
+  "tratamentos": [
+    {
+      "nome": "Limpeza de pele",
+      "descricao": "Pele limpa e renovada."
+    },
+    {
+      "nome": "Peeling e microagulhamento",
+      "descricao": "Revitalização facial."
+    },
+    {
+      "nome": "Drenagem linfática",
+      "descricao": "Reduz o inchaço."
+    },
+    {
+      "nome": "Massagem relaxante",
+      "descricao": "Para desacelerar."
+    },
+    {
+      "nome": "Contorno corporal",
+      "descricao": "Celulite e gordura localizada."
+    }
+  ],
+  "fotos": {
+    "hero": null
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "slug": "esbellt",
+  "estilo": "clean-luxo",
+  "nome": "Clínica Esbellt",
+  "cidade": "Mococa, SP",
+  "whatsapp": "5519999671462",
+  "google": {
+    "nota": 5,
+    "avaliacoes": 28,
+    "link": "https://maps.google.com/maps?cid=15465147989591629759"
+  },
+  "endereco": "R. Jorge Naufel, 40 - Vila Naufel",
+  "horarios": [
+    {
+      "dias": "Segunda a sexta",
+      "horas": "8h às 18h"
+    }
+  ],
+  "tratamentos": [
+    {
+      "nome": "Tratamentos estéticos",
+      "descricao": "Cuidados pessoais com atenção."
+    },
+    {
+      "nome": "Cuidados com a pele",
+      "descricao": "Para a sua rotina de beleza."
+    },
+    {
+      "nome": "Avaliação personalizada",
+      "descricao": "Para montar o plano certo para você."
+    }
+  ],
+  "fotos": {
+    "hero": null
+  }
+}

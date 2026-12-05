@@ -1,0 +1,44 @@
+{
+  "slug": "lucineia-campos",
+  "estilo": "moderno-vibrante",
+  "nome": "Clínica Estética Lucinéia Campos",
+  "cidade": "Varginha, MG",
+  "whatsapp": "5535988007914",
+  "google": {
+    "nota": 5,
+    "avaliacoes": 134,
+    "link": "https://maps.google.com/maps?cid=2975324664253776076"
+  },
+  "endereco": "R. Dr. Arnaldo, 135 - Vila Pinto",
+  "horarios": [
+    {
+      "dias": "Segunda a sexta",
+      "horas": "13h às 18h"
+    },
+    {
+      "dias": "Sábado",
+      "horas": "13h às 16h"
+    }
+  ],
+  "tratamentos": [
+    {
+      "nome": "Criolipólise",
+      "descricao": "Redução de gordura localizada pelo frio."
+    },
+    {
+      "nome": "Lipocavitação",
+      "descricao": "Tratamento de gordura localizada."
+    },
+    {
+      "nome": "Drenagem linfática",
+      "descricao": "Reduz o inchaço e melhora a circulação."
+    },
+    {
+      "nome": "Harmonização corporal",
+      "descricao": "Contorno com tecnologia."
+    }
+  ],
+  "fotos": {
+    "hero": null
+  }
+}

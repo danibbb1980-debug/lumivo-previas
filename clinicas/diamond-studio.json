@@ -1,0 +1,40 @@
+{
+  "slug": "diamond-studio",
+  "estilo": "moderno-vibrante",
+  "nome": "Diamond Studio de Estética",
+  "cidade": "Mococa, SP",
+  "whatsapp": "5519998076207",
+  "google": {
+    "nota": 5,
+    "avaliacoes": 20,
+    "link": "https://maps.google.com/maps?cid=8574674151096946696"
+  },
+  "endereco": "R. Rosa Espanha Greghi, 443 - Jardim Botânico",
+  "horarios": [
+    {
+      "dias": "Terça a sexta",
+      "horas": "8h às 19h"
+    },
+    {
+      "dias": "Sábado",
+      "horas": "8h às 16h"
+    }
+  ],
+  "tratamentos": [
+    {
+      "nome": "Depilação",
+      "descricao": "Pele lisa por mais tempo."
+    },
+    {
+      "nome": "Clareamento de virilha e axilas",
+      "descricao": "Pele mais uniforme."
+    },
+    {
+      "nome": "Plástica dos pés",
+      "descricao": "Pés macios e hidratados desde a primeira sessão."
+    }
+  ],
+  "fotos": {
+    "hero": null
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "slug": "aline-siqueira",
+  "estilo": "dark-premium",
+  "nome": "Dra. Aline Siqueira",
+  "cidade": "Espírito Santo do Pinhal, SP",
+  "whatsapp": "5519989207474",
+  "google": {
+    "nota": 5,
+    "avaliacoes": 21,
+    "link": "https://maps.google.com/maps?cid=12359058518586301870"
+  },
+  "endereco": "R. Pinheiro Machado, 228 - Sala 1 - Centro",
+  "horarios": [
+    {
+      "dias": "Segunda a sexta",
+      "horas": "9h às 19h"
+    },
+    {
+      "dias": "Sábado",
+      "horas": "9h às 12h"
+    }
+  ],
+  "tratamentos": [
+    {
+      "nome": "Harmonização facial",
+      "descricao": "Equilíbrio e naturalidade para o rosto."
+    },
+    {
+      "nome": "Cirurgia estética facial",
+      "descricao": "Procedimentos planejados com cuidado."
+    },
+    {
+      "nome": "Avaliação personalizada",
+      "descricao": "O primeiro passo para o seu plano."
+    }
+  ],
+  "fotos": {
+    "hero": null
+  },
+  "tipo": "Harmonização e cirurgia estética facial"
+}

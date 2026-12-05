@@ -1,0 +1,57 @@
+{
+  "slug": "thais-ribeiro",
+  "estilo": "moderno-vibrante",
+  "nome": "Estética Corporal Avançada Thais Ribeiro",
+  "cidade": "Pouso Alegre, MG",
+  "whatsapp": "5535999773579",
+  "google": {
+    "nota": 5,
+    "avaliacoes": 24,
+    "link": "https://maps.google.com/maps?cid=9979330858689087190"
+  },
+  "endereco": "R. Dr. José Alfredo de Paula, 137 - Centro",
+  "horarios": [
+    {
+      "dias": "Segunda a sexta",
+      "horas": "8h às 19h"
+    },
+    {
+      "dias": "Sábado",
+      "horas": "9h às 18h"
+    }
+  ],
+  "tratamentos": [
+    {
+      "nome": "Criolipólise",
+      "descricao": "Redução de gordura localizada pelo frio."
+    },
+    {
+      "nome": "Harmonização corporal",
+      "descricao": "Contorno e firmeza."
+    },
+    {
+      "nome": "Pós-operatório facial e corporal",
+      "descricao": "Cuidados para a sua recuperação."
+    },
+    {
+      "nome": "Radiofrequência",
+      "descricao": "Firmeza para a pele."
+    },
+    {
+      "nome": "Enzimas",
+      "descricao": "Aplicação direcionada."
+    },
+    {
+      "nome": "Drenagem linfática",
+      "descricao": "Reduz o inchaço."
+    },
+    {
+      "nome": "Limpeza de pele",
+      "descricao": "Pele limpa e renovada."
+    }
+  ],
+  "fotos": {
+    "hero": null
+  },
+  "instagram": "@esteticacorporal.thais"
+}

@@ -1,0 +1,36 @@
+{
+  "slug": "studio-m",
+  "estilo": "moderno-vibrante",
+  "nome": "Studio M Estética",
+  "cidade": "Espírito Santo do Pinhal, SP",
+  "whatsapp": "5519997276324",
+  "google": {
+    "nota": 5,
+    "avaliacoes": 31,
+    "link": "https://maps.google.com/maps?cid=15171084875432731648"
+  },
+  "endereco": "R. Francisco Glicério, 296 - Centro",
+  "horarios": [
+    {
+      "dias": "Terça a sábado",
+      "horas": "8h às 11h e 13h às 19h"
+    }
+  ],
+  "tratamentos": [
+    {
+      "nome": "Tratamentos estéticos",
+      "descricao": "Feitos com atenção a cada detalhe."
+    },
+    {
+      "nome": "Cuidados faciais",
+      "descricao": "Para a sua rotina de autocuidado."
+    },
+    {
+      "nome": "Avaliação personalizada",
+      "descricao": "Para montar o plano certo para você."
+    }
+  ],
+  "fotos": {
+    "hero": null
+  }
+}

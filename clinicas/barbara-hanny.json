@@ -1,0 +1,41 @@
+{
+  "slug": "barbara-hanny",
+  "estilo": "clean-luxo",
+  "nome": "Estética Bárbara Hanny",
+  "cidade": "Varginha, MG",
+  "whatsapp": "5535999403550",
+  "google": {
+    "nota": 4.9,
+    "avaliacoes": 166,
+    "link": "https://maps.google.com/maps?cid=17801265115122433262"
+  },
+  "endereco": "Tv. Dona Emília, 30 - Centro",
+  "horarios": [
+    {
+      "dias": "Segunda a sexta",
+      "horas": "8h às 19h"
+    }
+  ],
+  "tratamentos": [
+    {
+      "nome": "Tratamentos sem agulhas",
+      "descricao": "Com o método russo."
+    },
+    {
+      "nome": "Gordura localizada",
+      "descricao": "Protocolos direcionados."
+    },
+    {
+      "nome": "Estrias",
+      "descricao": "Tratamentos para uma pele mais uniforme."
+    },
+    {
+      "nome": "Protocolos faciais e corporais",
+      "descricao": "Personalizados para você."
+    }
+  ],
+  "fotos": {
+    "hero": null
+  },
+  "instagram": "@esteticabarbarahanny"
+}

@@ -1,0 +1,42 @@
+{
+  "slug": "taisa-rodrigues",
+  "estilo": "dark-premium",
+  "nome": "Dra. Taisa Rodrigues",
+  "cidade": "Varginha, MG",
+  "whatsapp": "5535997696060",
+  "google": {
+    "nota": 5,
+    "avaliacoes": 61,
+    "link": "https://maps.google.com/maps?cid=5848646811788550717"
+  },
+  "endereco": "R. Delfim Moreira, 324 - Sala 7 - Centro",
+  "horarios": [
+    {
+      "dias": "Segunda a sexta",
+      "horas": "7h30 às 20h30"
+    }
+  ],
+  "tratamentos": [
+    {
+      "nome": "Toxina botulínica",
+      "descricao": "Suaviza as linhas de expressão com naturalidade."
+    },
+    {
+      "nome": "Preenchimentos",
+      "descricao": "Contorno e volume planejados para o seu rosto."
+    },
+    {
+      "nome": "Bioestimuladores de colágeno",
+      "descricao": "Mais firmeza com o colágeno do próprio corpo."
+    },
+    {
+      "nome": "Fios de PDO",
+      "descricao": "Efeito de sustentação sem cirurgia."
+    }
+  ],
+  "fotos": {
+    "hero": null
+  },
+  "tipo": "Harmonização orofacial",
+  "instagram": "@drataisarodrigues"
+}

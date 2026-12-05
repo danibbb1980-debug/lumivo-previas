@@ -1,0 +1,29 @@
+{
+  "slug": "ana-carolina-garcia",
+  "estilo": "clean-luxo",
+  "nome": "Ana Carolina Garcia",
+  "cidade": "Poços de Caldas, MG",
+  "whatsapp": "5535910011866",
+  "google": {
+    "nota": 5,
+    "avaliacoes": 27,
+    "link": "https://maps.google.com/maps?cid=7476590547581121277"
+  },
+  "endereco": "R. Rio Grande do Sul, 645 - Sala 2 - Centro",
+  "horarios": [],
+  "tratamentos": [
+    {
+      "nome": "Harmonização facial",
+      "descricao": "Tratamentos personalizados com foco em resultados naturais."
+    },
+    {
+      "nome": "Avaliação facial",
+      "descricao": "Para montar o plano certo para você."
+    }
+  ],
+  "fotos": {
+    "hero": null
+  },
+  "tipo": "Harmonização facial",
+  "instagram": "@dra.anacarolinagarcia"
+}

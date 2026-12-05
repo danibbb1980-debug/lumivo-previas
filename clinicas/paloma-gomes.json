@@ -1,0 +1,42 @@
+{
+  "slug": "paloma-gomes",
+  "estilo": "dark-premium",
+  "nome": "Paloma Gomes",
+  "cidade": "Alfenas, MG",
+  "whatsapp": "5535999080748",
+  "google": {
+    "nota": 5,
+    "avaliacoes": 45,
+    "link": "https://maps.google.com/maps?cid=14749474911601741010"
+  },
+  "endereco": "Av. São José, 1303 - Centro (próximo ao correio central)",
+  "horarios": [
+    {
+      "dias": "Segunda a sexta",
+      "horas": "13h às 19h"
+    }
+  ],
+  "tratamentos": [
+    {
+      "nome": "Toxina botulínica",
+      "descricao": "Suaviza as linhas de expressão com naturalidade."
+    },
+    {
+      "nome": "Preenchimentos",
+      "descricao": "Contorno e volume planejados para o seu rosto."
+    },
+    {
+      "nome": "Bioestimuladores de colágeno",
+      "descricao": "Mais firmeza com o colágeno do próprio corpo."
+    },
+    {
+      "nome": "Fios de PDO",
+      "descricao": "Efeito de sustentação sem cirurgia."
+    }
+  ],
+  "fotos": {
+    "hero": null
+  },
+  "tipo": "Especialista em botox e harmonização",
+  "instagram": "@palomagomesestetica"
+}

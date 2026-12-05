@@ -1,0 +1,42 @@
+{
+  "slug": "maria-eduarda-wenceslau",
+  "estilo": "clean-luxo",
+  "nome": "Dra. Maria Eduarda Wenceslau",
+  "cidade": "Pouso Alegre, MG",
+  "whatsapp": "5535999445170",
+  "google": {
+    "nota": 5,
+    "avaliacoes": 39,
+    "link": "https://maps.google.com/maps?cid=13332116905605718963"
+  },
+  "endereco": "Endereço pelo WhatsApp",
+  "horarios": [
+    {
+      "dias": "Segunda a sexta",
+      "horas": "9h às 20h"
+    },
+    {
+      "dias": "Sábado",
+      "horas": "9h às 13h"
+    }
+  ],
+  "tratamentos": [
+    {
+      "nome": "Método Quiet Beauty",
+      "descricao": "Resultados elegantes, regenerativos e sutis."
+    },
+    {
+      "nome": "Harmonização facial",
+      "descricao": "Realce dos traços com naturalidade."
+    },
+    {
+      "nome": "Harmonização corporal",
+      "descricao": "Contorno e firmeza."
+    }
+  ],
+  "fotos": {
+    "hero": null
+  },
+  "tipo": "Biomédica, estética avançada",
+  "promessa": "Harmonização facial e corporal com o método Quiet Beauty: resultados elegantes e sutis."
+}

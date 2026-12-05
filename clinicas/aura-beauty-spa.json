@@ -1,0 +1,50 @@
+{
+  "slug": "aura-beauty-spa",
+  "estilo": "clean-luxo",
+  "nome": "Aura Beauty Spa",
+  "cidade": "Varginha, MG",
+  "whatsapp": "5535999090334",
+  "google": {
+    "nota": 5,
+    "avaliacoes": 421,
+    "link": "https://maps.google.com/maps?cid=18001902925030231664"
+  },
+  "endereco": "R. Dr. Arnaldo, 135 - Vila Pinto",
+  "horarios": [
+    {
+      "dias": "Segunda",
+      "horas": "9h às 18h"
+    },
+    {
+      "dias": "Terça a sábado",
+      "horas": "8h às 20h"
+    }
+  ],
+  "tratamentos": [
+    {
+      "nome": "Estética facial e corporal",
+      "descricao": "Cuidados completos de bem-estar."
+    },
+    {
+      "nome": "Massagens relaxantes",
+      "descricao": "Um tempo só seu."
+    },
+    {
+      "nome": "Design de sobrancelhas",
+      "descricao": "Desenho pensado para o seu rosto."
+    },
+    {
+      "nome": "Cabelo",
+      "descricao": "Cortes, coloração e terapias capilares."
+    },
+    {
+      "nome": "Unhas",
+      "descricao": "Manicure e unhas de gel."
+    }
+  ],
+  "fotos": {
+    "hero": null
+  },
+  "tipo": "Clínica de estética e salão de beleza",
+  "promessa": "Uma experiência completa de bem-estar e autocuidado, da estética ao cabelo."
+}

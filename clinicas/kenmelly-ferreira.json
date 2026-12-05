@@ -1,0 +1,53 @@
+{
+  "slug": "kenmelly-ferreira",
+  "estilo": "dark-premium",
+  "nome": "Dra. Kenmelly Ferreira",
+  "cidade": "Pouso Alegre, MG",
+  "whatsapp": "5535999292926",
+  "google": {
+    "nota": 5,
+    "avaliacoes": 40,
+    "link": "https://maps.google.com/maps?cid=5699038410155030390"
+  },
+  "endereco": "Av. Alberto de Barros Cobra, 460 - Nova Pouso Alegre",
+  "horarios": [
+    {
+      "dias": "Segunda",
+      "horas": "13h às 20h30"
+    },
+    {
+      "dias": "Terça a sexta",
+      "horas": "8h às 20h30"
+    },
+    {
+      "dias": "Sábado",
+      "horas": "8h às 16h"
+    }
+  ],
+  "tratamentos": [
+    {
+      "nome": "Harmonização facial",
+      "descricao": "Equilíbrio e naturalidade para o rosto."
+    },
+    {
+      "nome": "Preenchimento",
+      "descricao": "Contorno e volume planejados."
+    },
+    {
+      "nome": "Toxina botulínica",
+      "descricao": "Suaviza as linhas de expressão."
+    },
+    {
+      "nome": "Fios de PDO",
+      "descricao": "Sustentação sem cirurgia."
+    },
+    {
+      "nome": "Enzimas e peelings",
+      "descricao": "Tratamentos para o corpo e a pele."
+    }
+  ],
+  "fotos": {
+    "hero": null
+  },
+  "tipo": "Estética avançada"
+}

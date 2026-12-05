@@ -1,0 +1,41 @@
+{
+  "slug": "daniela-furtado",
+  "estilo": "clean-luxo",
+  "nome": "Dra. Daniela Furtado",
+  "cidade": "Mococa, SP",
+  "whatsapp": "5519993794260",
+  "google": {
+    "nota": 5,
+    "avaliacoes": 36,
+    "link": "https://maps.google.com/maps?cid=9342579940614615361"
+  },
+  "endereco": "R. Antônio Cristóvão, 490 - Centro",
+  "horarios": [
+    {
+      "dias": "Segunda a sexta",
+      "horas": "16h30 às 21h"
+    },
+    {
+      "dias": "Sábado",
+      "horas": "8h às 20h"
+    }
+  ],
+  "tratamentos": [
+    {
+      "nome": "Rejuvenescimento",
+      "descricao": "Tratamentos para a autoestima."
+    },
+    {
+      "nome": "Cuidados com a pele",
+      "descricao": "Em um ambiente acolhedor."
+    },
+    {
+      "nome": "Avaliação personalizada",
+      "descricao": "Para montar o plano certo para você."
+    }
+  ],
+  "fotos": {
+    "hero": null
+  },
+  "tipo": "Enfermagem estética"
+}

@@ -1,0 +1,41 @@
+{
+  "slug": "bruna-bru",
+  "estilo": "clean-luxo",
+  "nome": "Bruna Bru Esteticista Cosmetóloga",
+  "cidade": "Alfenas, MG",
+  "whatsapp": "5535987046089",
+  "google": {
+    "nota": 5,
+    "avaliacoes": 61,
+    "link": "https://maps.google.com/maps?cid=9475351648099785814"
+  },
+  "endereco": "R. Nabor Toledo Lopes, 1214 - Vila Borges",
+  "horarios": [
+    {
+      "dias": "Segunda a sábado",
+      "horas": "13h às 21h"
+    }
+  ],
+  "tratamentos": [
+    {
+      "nome": "Rejuvenescimento com luz pulsada",
+      "descricao": "Renovação para a pele."
+    },
+    {
+      "nome": "Peelings químicos",
+      "descricao": "Textura e uniformidade."
+    },
+    {
+      "nome": "Design de sobrancelhas com linha",
+      "descricao": "Desenho preciso."
+    },
+    {
+      "nome": "Depilação com cera",
+      "descricao": "Pele lisa por mais tempo."
+    }
+  ],
+  "fotos": {
+    "hero": null
+  },
+  "tipo": "Spa facial"
+}

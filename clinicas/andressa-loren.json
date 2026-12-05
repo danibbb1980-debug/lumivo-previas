@@ -1,0 +1,40 @@
+{
+  "slug": "andressa-loren",
+  "estilo": "clean-luxo",
+  "nome": "Andressa Loren Estética & Saúde",
+  "cidade": "Alfenas, MG",
+  "whatsapp": "5535998659787",
+  "google": {
+    "nota": 5,
+    "avaliacoes": 72,
+    "link": "https://maps.google.com/maps?cid=16212178694205633377"
+  },
+  "endereco": "Av. São José, 1353 - Sala 10 - Parque das Nações",
+  "horarios": [
+    {
+      "dias": "Segunda a sexta",
+      "horas": "8h às 18h"
+    },
+    {
+      "dias": "Sábado",
+      "horas": "9h às 12h"
+    }
+  ],
+  "tratamentos": [
+    {
+      "nome": "Avaliação estética",
+      "descricao": "O primeiro passo para o seu plano."
+    },
+    {
+      "nome": "Tratamentos faciais",
+      "descricao": "Técnicas atualizadas para a sua pele."
+    },
+    {
+      "nome": "Tratamentos corporais",
+      "descricao": "Cuidados com ética e respeito."
+    }
+  ],
+  "fotos": {
+    "hero": null
+  }
+}

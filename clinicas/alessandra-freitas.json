@@ -1,0 +1,48 @@
+{
+  "slug": "alessandra-freitas",
+  "estilo": "moderno-vibrante",
+  "nome": "Alessandra Freitas Esteticista",
+  "cidade": "Alfenas, MG",
+  "whatsapp": "5535988057000",
+  "google": {
+    "nota": 5,
+    "avaliacoes": 44,
+    "link": "https://maps.google.com/maps?cid=10926052142256198329"
+  },
+  "endereco": "R. Alterosa, 499 - Cruz Preta",
+  "horarios": [
+    {
+      "dias": "Segunda a sábado",
+      "horas": "7h às 20h"
+    }
+  ],
+  "tratamentos": [
+    {
+      "nome": "Drenagem linfática",
+      "descricao": "Também no pós-operatório."
+    },
+    {
+      "nome": "Massagem relaxante e modeladora",
+      "descricao": "Para relaxar e modelar."
+    },
+    {
+      "nome": "Limpeza de pele profunda",
+      "descricao": "Pele limpa e renovada."
+    },
+    {
+      "nome": "Radiofrequência",
+      "descricao": "Firmeza para a pele."
+    },
+    {
+      "nome": "Gordura localizada e celulite",
+      "descricao": "Terapias direcionadas."
+    },
+    {
+      "nome": "SPA Day",
+      "descricao": "Um dia inteiro de cuidado."
+    }
+  ],
+  "fotos": {
+    "hero": null
+  }
+}

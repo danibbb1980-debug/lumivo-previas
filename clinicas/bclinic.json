@@ -1,0 +1,37 @@
+{
+  "slug": "bclinic",
+  "estilo": "clean-luxo",
+  "nome": "BClinic Dra. Júlia Beraldo",
+  "cidade": "Pouso Alegre, MG",
+  "whatsapp": "5535999003915",
+  "google": {
+    "nota": 5,
+    "avaliacoes": 35,
+    "link": "https://maps.google.com/maps?cid=3367282552727597570"
+  },
+  "endereco": "Av. Alberto de Barros Cobra, 96 - Nova Pouso Alegre",
+  "horarios": [
+    {
+      "dias": "Segunda a sábado",
+      "horas": "8h às 19h"
+    }
+  ],
+  "tratamentos": [
+    {
+      "nome": "Tratamentos faciais",
+      "descricao": "Protocolos de alto padrão para o rosto."
+    },
+    {
+      "nome": "Tratamentos corporais",
+      "descricao": "Cuidados para realçar a beleza natural."
+    },
+    {
+      "nome": "Avaliação personalizada",
+      "descricao": "Para montar o plano certo para você."
+    }
+  ],
+  "fotos": {
+    "hero": null
+  },
+  "instagram": "@doutorajuliab"
+}

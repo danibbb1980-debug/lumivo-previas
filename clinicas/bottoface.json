@@ -1,0 +1,49 @@
+{
+  "slug": "bottoface",
+  "estilo": "moderno-vibrante",
+  "nome": "Bottoface",
+  "cidade": "Varginha, MG",
+  "whatsapp": "5535999277374",
+  "google": {
+    "nota": 4.9,
+    "avaliacoes": 65,
+    "link": "https://maps.google.com/maps?cid=1067505378801187434"
+  },
+  "endereco": "R. Dona Margarida, 60 - Centro",
+  "horarios": [
+    {
+      "dias": "Segunda a quinta",
+      "horas": "8h às 18h"
+    },
+    {
+      "dias": "Sexta",
+      "horas": "8h às 17h"
+    }
+  ],
+  "tratamentos": [
+    {
+      "nome": "Toxina botulínica",
+      "descricao": "Suaviza as linhas de expressão."
+    },
+    {
+      "nome": "Preenchimento labial e facial",
+      "descricao": "Contorno e volume planejados."
+    },
+    {
+      "nome": "Lipo de papada",
+      "descricao": "Redução da gordura sob o queixo."
+    },
+    {
+      "nome": "Rinomodelação",
+      "descricao": "Ajuste do nariz sem cirurgia."
+    },
+    {
+      "nome": "Fios de sustentação",
+      "descricao": "Efeito lifting sem cirurgia."
+    }
+  ],
+  "fotos": {
+    "hero": null
+  },
+  "tipo": "Clínica de harmonização orofacial"
+}

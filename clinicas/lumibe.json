@@ -1,0 +1,50 @@
+{
+  "slug": "lumibe",
+  "estilo": "dark-premium",
+  "nome": "Clínica Lumibe",
+  "cidade": "Andradas, MG",
+  "whatsapp": "5535998037316",
+  "google": {
+    "nota": 5,
+    "avaliacoes": 8,
+    "link": "https://maps.google.com/maps?cid=10574719923001071306"
+  },
+  "endereco": "Rua Guerino Costa, 112 - Centro",
+  "horarios": [
+    {
+      "dias": "Segunda a sexta",
+      "horas": "9h30 às 18h30"
+    }
+  ],
+  "tratamentos": [
+    {
+      "nome": "Preenchimento labial",
+      "descricao": "Contorno e volume para os lábios."
+    },
+    {
+      "nome": "Rinomodelação",
+      "descricao": "Ajuste do contorno do nariz sem cirurgia."
+    },
+    {
+      "nome": "Toxina botulínica",
+      "descricao": "Suaviza as linhas de expressão."
+    },
+    {
+      "nome": "Preenchimento de olheiras",
+      "descricao": "Olhar mais descansado."
+    },
+    {
+      "nome": "Bioestimuladores de colágeno",
+      "descricao": "Mais firmeza para a pele."
+    },
+    {
+      "nome": "Ozonioterapia",
+      "descricao": "Terapia complementar."
+    }
+  ],
+  "fotos": {
+    "hero": null
+  },
+  "tipo": "Harmonização facial e estética avançada",
+  "promessa": "Estética avançada com ética, segurança e atendimento individual."
+}
