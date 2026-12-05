@@ -1,0 +1,68 @@
+{
+  "slug": "exemplo",
+  "estilo": "clean-luxo",
+  "nome": "Aurora Estética Avançada",
+  "nomeCurto": "Aurora",
+  "tipo": "Clínica de estética",
+  "promessa": "Tratamentos faciais e corporais com avaliação individual e acompanhamento do início ao resultado.",
+  "cidade": "Poços de Caldas, MG",
+  "whatsapp": "5535984487206",
+  "instagram": "@auroraestetica.exemplo",
+  "google": {
+    "nota": 4.9,
+    "avaliacoes": 127,
+    "link": null
+  },
+  "tratamentos": [
+    {
+      "nome": "Limpeza de pele profunda",
+      "descricao": "Extração, esfoliação e hidratação para uma pele mais uniforme."
+    },
+    {
+      "nome": "Toxina botulínica",
+      "descricao": "Suaviza linhas de expressão da testa e ao redor dos olhos."
+    },
+    {
+      "nome": "Preenchimento labial",
+      "descricao": "Contorno e volume planejados para o seu rosto."
+    },
+    {
+      "nome": "Bioestimulador de colágeno",
+      "descricao": "Estimula a produção natural de colágeno para mais firmeza."
+    },
+    {
+      "nome": "Depilação a laser",
+      "descricao": "Sessões rápidas, para todas as áreas do corpo."
+    },
+    {
+      "nome": "Drenagem linfática",
+      "descricao": "Massagem que reduz o inchaço e melhora a circulação."
+    }
+  ],
+  "tituloSobre": "Quem cuida de você",
+  "sobre": "Na Aurora, cada tratamento começa com uma conversa. A equipe avalia a sua pele, entende o que você quer e monta um plano com sessões e prazos claros.\nO espaço fica no centro de Poços de Caldas, com salas individuais e atendimento com hora marcada.",
+  "diferenciais": [
+    "Avaliação antes de qualquer procedimento",
+    "Plano de tratamento por escrito",
+    "Retorno incluído para acompanhar o resultado"
+  ],
+  "endereco": "Rua Assis Figueiredo, Centro",
+  "horarios": [
+    {
+      "dias": "Segunda a sexta",
+      "horas": "9h às 19h"
+    },
+    {
+      "dias": "Sábado",
+      "horas": "9h às 13h"
+    }
+  ],
+  "fotos": {
+    "hero": null
+  },
+  "previa": {
+    "ativa": true,
+    "texto": "Modelo de demonstração da Lumivo Web, com uma clínica fictícia."
+  },
+  "demo": true
+}
