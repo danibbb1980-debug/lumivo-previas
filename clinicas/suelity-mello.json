@@ -1,0 +1,43 @@
+{
+  "slug": "suelity-mello",
+  "estilo": "moderno-vibrante",
+  "nome": "Suélity Mello Beauty",
+  "nomeCurto": "Suélity",
+  "promessa": "Uma experiência de autocuidado personalizada, em um ambiente acolhedor pensado em cada detalhe.",
+  "cidade": "Andradas, MG",
+  "whatsapp": "5535992122508",
+  "instagram": "@suelitymellobeauty",
+  "google": {
+    "nota": 5,
+    "avaliacoes": 38,
+    "link": "https://maps.google.com/maps?cid=12270275510318169232"
+  },
+  "tratamentos": [
+    {
+      "nome": "Tratamentos personalizados",
+      "descricao": "Montados a partir do que você precisa."
+    },
+    {
+      "nome": "Cuidados faciais",
+      "descricao": "Um momento de renovação para a pele."
+    },
+    {
+      "nome": "Experiência de autocuidado",
+      "descricao": "Tempo para você, do início ao fim."
+    }
+  ],
+  "endereco": "Rua Osvaldo Bertoli, 97 - Jardim Mantiqueira II",
+  "horarios": [
+    {
+      "dias": "Terça a sexta",
+      "horas": "9h às 18h"
+    },
+    {
+      "dias": "Sábado",
+      "horas": "9h às 17h"
+    }
+  ],
+  "fotos": {
+    "hero": null
+  }
+}

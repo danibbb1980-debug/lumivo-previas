@@ -1,0 +1,63 @@
+{
+  "slug": "julia-loyolla",
+  "estilo": "clean-luxo",
+  "nome": "Dra. Júlia Loyolla",
+  "nomeCurto": "Júlia",
+  "tipo": "Biomédica esteta",
+  "promessa": "Tratamentos modernos e personalizados, com segurança e resultados naturais.",
+  "cidade": "São João da Boa Vista, SP",
+  "whatsapp": "5519993558896",
+  "google": {
+    "nota": 5,
+    "avaliacoes": 38,
+    "link": "https://maps.google.com/maps?cid=10343195571530987149"
+  },
+  "tratamentos": [
+    {
+      "nome": "Harmonização facial",
+      "descricao": "Toxina botulínica, preenchedores e bioestimuladores."
+    },
+    {
+      "nome": "Harmonização corporal",
+      "descricao": "Protocolos para contorno e firmeza."
+    },
+    {
+      "nome": "Depilação a laser",
+      "descricao": "Sessões práticas para todas as áreas."
+    },
+    {
+      "nome": "Remoção de tatuagem",
+      "descricao": "Clareamento gradual com laser."
+    },
+    {
+      "nome": "Tratamento de manchas",
+      "descricao": "Pele mais uniforme."
+    },
+    {
+      "nome": "Limpeza de pele profunda",
+      "descricao": "Pele limpa e renovada."
+    },
+    {
+      "nome": "Massagens",
+      "descricao": "Para relaxar e cuidar do corpo."
+    }
+  ],
+  "endereco": "R. Racticliff, 301 - Pratinha",
+  "horarios": [
+    {
+      "dias": "Terça a quinta",
+      "horas": "9h às 19h"
+    },
+    {
+      "dias": "Sexta",
+      "horas": "9h às 18h"
+    },
+    {
+      "dias": "Sábado",
+      "horas": "9h às 13h"
+    }
+  ],
+  "fotos": {
+    "hero": null
+  }
+}

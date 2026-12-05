@@ -1,0 +1,47 @@
+{
+  "slug": "marta-reis",
+  "estilo": "clean-luxo",
+  "nome": "Clínica de Estética Dra. Marta Reis",
+  "nomeCurto": "Marta",
+  "tipo": "Beauty & Academy",
+  "promessa": "Tratamentos faciais e corporais com um olhar humanizado, que equilibra corpo, mente e bem-estar.",
+  "cidade": "Poços de Caldas, MG",
+  "whatsapp": "5535998677910",
+  "google": {
+    "nota": 5,
+    "avaliacoes": 107,
+    "link": "https://maps.google.com/maps?cid=2417600065889979562"
+  },
+  "tratamentos": [
+    {
+      "nome": "Tratamentos faciais",
+      "descricao": "Protocolos exclusivos para cada tipo de pele."
+    },
+    {
+      "nome": "Tratamentos corporais",
+      "descricao": "Cuidados planejados para o seu objetivo."
+    },
+    {
+      "nome": "Enzimas para gordura localizada",
+      "descricao": "Aplicação direcionada nas áreas que você quer tratar."
+    },
+    {
+      "nome": "Massagens",
+      "descricao": "Técnicas especializadas para relaxar e cuidar do corpo."
+    },
+    {
+      "nome": "Curso de Dermaplaning",
+      "descricao": "Formação para profissionais da estética."
+    }
+  ],
+  "endereco": "R. Goiás, 19 - Centro (próximo à Santa Casa)",
+  "horarios": [
+    {
+      "dias": "Segunda a sexta",
+      "horas": "13h30 às 19h"
+    }
+  ],
+  "fotos": {
+    "hero": null
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "slug": "dislaine-queiroz",
+  "estilo": "dark-premium",
+  "nome": "Dislaine Queiroz Estética Avançada",
+  "nomeCurto": "Dislaine",
+  "promessa": "Estética avançada em um espaço confortável, com tratamentos pensados para a saúde e a beleza da sua pele.",
+  "cidade": "Poços de Caldas, MG",
+  "whatsapp": "5535910184940",
+  "google": {
+    "nota": 5,
+    "avaliacoes": 106,
+    "link": "https://maps.google.com/maps?cid=3806005853521277088"
+  },
+  "tratamentos": [
+    {
+      "nome": "Dermaplaning",
+      "descricao": "Pele mais lisa, uniforme e pronta para receber cuidados."
+    },
+    {
+      "nome": "Tratamentos de pele personalizados",
+      "descricao": "Montados a partir da avaliação da sua pele."
+    },
+    {
+      "nome": "Estética facial avançada",
+      "descricao": "Protocolos para realçar a beleza com saúde."
+    }
+  ],
+  "endereco": "Rua México, 54 - Quissisana",
+  "horarios": [
+    {
+      "dias": "Segunda a sexta",
+      "horas": "9h às 12h e 14h às 19h"
+    },
+    {
+      "dias": "Sábado",
+      "horas": "8h às 12h"
+    }
+  ],
+  "fotos": {
+    "hero": null
+  }
+}

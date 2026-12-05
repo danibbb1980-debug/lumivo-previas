@@ -1,0 +1,59 @@
+{
+  "slug": "isabel-marques",
+  "estilo": "dark-premium",
+  "nome": "Dra. Isabel Marques",
+  "nomeCurto": "Isabel",
+  "tipo": "Harmonização facial e estética avançada",
+  "promessa": "Mais de 20 anos na área da saúde, com tratamentos que buscam resultados naturais e autoestima.",
+  "cidade": "São João da Boa Vista, SP",
+  "whatsapp": "5511981948848",
+  "google": {
+    "nota": 5,
+    "avaliacoes": 51,
+    "link": "https://maps.google.com/maps?cid=10940705130846900277"
+  },
+  "tratamentos": [
+    {
+      "nome": "Toxina botulínica",
+      "descricao": "Suaviza linhas de expressão com naturalidade."
+    },
+    {
+      "nome": "Preenchimentos",
+      "descricao": "Contorno e volume planejados para o seu rosto."
+    },
+    {
+      "nome": "Fios de sustentação",
+      "descricao": "Efeito lifting sem cirurgia."
+    },
+    {
+      "nome": "Bioestimuladores de colágeno",
+      "descricao": "Mais firmeza com o colágeno do próprio corpo."
+    },
+    {
+      "nome": "Lipo de papada",
+      "descricao": "Redução da gordura sob o queixo."
+    },
+    {
+      "nome": "Microagulhamento e peeling químico",
+      "descricao": "Renovação e textura da pele."
+    },
+    {
+      "nome": "Escleroterapia",
+      "descricao": "Tratamento de vasinhos."
+    }
+  ],
+  "endereco": "Av. Dr. Oscar Pirajá Martins, 322 - Jardim Santo André",
+  "horarios": [
+    {
+      "dias": "Segunda a sexta",
+      "horas": "13h às 20h"
+    },
+    {
+      "dias": "Sábado",
+      "horas": "8h às 13h"
+    }
+  ],
+  "fotos": {
+    "hero": null
+  }
+}

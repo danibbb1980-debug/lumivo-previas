@@ -1,0 +1,54 @@
+{
+  "slug": "amanda-guido",
+  "estilo": "clean-luxo",
+  "nome": "Amanda Guido Estética",
+  "nomeCurto": "Amanda",
+  "promessa": "Cuidados com a pele e drenagens feitos com calma, técnica e atenção a cada detalhe.",
+  "cidade": "Poços de Caldas, MG",
+  "whatsapp": "5535999355468",
+  "google": {
+    "nota": 5,
+    "avaliacoes": 310,
+    "link": "https://maps.google.com/maps?cid=16700670456969377167"
+  },
+  "tratamentos": [
+    {
+      "nome": "Limpeza de pele personalizada",
+      "descricao": "Ajustada ao tipo e ao momento da sua pele."
+    },
+    {
+      "nome": "Dermaplaning",
+      "descricao": "Esfoliação que deixa a pele mais lisa e uniforme."
+    },
+    {
+      "nome": "Microagulhamento facial",
+      "descricao": "Estimula a renovação da pele do rosto."
+    },
+    {
+      "nome": "Hydra Gloss Lips",
+      "descricao": "Hidratação profunda para lábios macios e com brilho."
+    },
+    {
+      "nome": "Drenagem linfática para gestantes",
+      "descricao": "Alívio do inchaço com segurança durante a gestação."
+    },
+    {
+      "nome": "Drenagem linfática com ultrassom",
+      "descricao": "Drenagem manual associada ao ultrassom terapêutico."
+    },
+    {
+      "nome": "Massagem relaxante",
+      "descricao": "Um tempo só seu para aliviar a tensão."
+    }
+  ],
+  "endereco": "R. Cap. Afonso Junqueira, 180 - Centro",
+  "horarios": [
+    {
+      "dias": "Segunda a sexta",
+      "horas": "9h às 17h"
+    }
+  ],
+  "fotos": {
+    "hero": null
+  }
+}

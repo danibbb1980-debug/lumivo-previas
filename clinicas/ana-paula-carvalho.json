@@ -1,0 +1,47 @@
+{
+  "slug": "ana-paula-carvalho",
+  "estilo": "dark-premium",
+  "nome": "Dra. Ana Paula Carvalho",
+  "nomeCurto": "Ana Paula",
+  "tipo": "Estética avançada",
+  "promessa": "Atendimento discreto e individual, com foco em resultados naturais.",
+  "cidade": "Poços de Caldas, MG",
+  "whatsapp": "5535991478550",
+  "google": {
+    "nota": 5,
+    "avaliacoes": 39,
+    "link": "https://maps.google.com/maps?cid=9335841582633218523"
+  },
+  "tratamentos": [
+    {
+      "nome": "Toxina botulínica",
+      "descricao": "Suaviza as linhas de expressão."
+    },
+    {
+      "nome": "Skinbooster",
+      "descricao": "Hidratação profunda e viço para a pele."
+    },
+    {
+      "nome": "Limpeza de pele profunda",
+      "descricao": "Pele limpa e renovada."
+    },
+    {
+      "nome": "Lipo sem agulhas",
+      "descricao": "Tratamento de gordura localizada sem cortes."
+    },
+    {
+      "nome": "Harmonização íntima feminina",
+      "descricao": "Cuidado íntimo com discrição e acolhimento."
+    }
+  ],
+  "endereco": "Av. Champagnat, 500 - São Domingos",
+  "horarios": [
+    {
+      "dias": "Segunda a sexta",
+      "horas": "15h às 20h"
+    }
+  ],
+  "fotos": {
+    "hero": null
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "slug": "jessika-amaral",
+  "estilo": "clean-luxo",
+  "nome": "Clínica Dra. Jéssika Amaral",
+  "nomeCurto": "Jéssika",
+  "tipo": "Biomedicina estética",
+  "promessa": "Planos de tratamento personalizados que unem saúde, beleza e autocuidado.",
+  "cidade": "Andradas, MG",
+  "whatsapp": "5535997689823",
+  "instagram": "@dra.jessikaamaral",
+  "google": {
+    "nota": 5,
+    "avaliacoes": 43,
+    "link": "https://maps.google.com/maps?cid=11595427571052562721"
+  },
+  "tratamentos": [
+    {
+      "nome": "Avaliação estética",
+      "descricao": "O primeiro passo para um plano feito para você."
+    },
+    {
+      "nome": "Tratamentos faciais",
+      "descricao": "Cuidados de biomedicina estética para o rosto."
+    },
+    {
+      "nome": "Tratamentos corporais",
+      "descricao": "Protocolos para os seus objetivos."
+    }
+  ],
+  "endereco": "R. Milton Sebastião Barbosa, 112 - Vila Maganhoto",
+  "horarios": [
+    {
+      "dias": "Segunda a sexta",
+      "horas": "9h às 19h"
+    },
+    {
+      "dias": "Sábado",
+      "horas": "9h às 12h"
+    }
+  ],
+  "fotos": {
+    "hero": null
+  }
+}
