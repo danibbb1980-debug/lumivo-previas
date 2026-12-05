@@ -6,4 +6,4 @@
    - `previa.texto`: faixa no topo da prévia
    - `demo: true` mostra o seletor de estilos (só para demonstração)
 2. Rode `node build.mjs`. As páginas saem em `dist/<slug>/index.html`.
-3. Envie para o GitHub (`git push`). O Cloudflare Pages publica sozinho (comando de build: `node build.mjs`, pasta de saída: `dist`).
+3. Envie para o GitHub (`git push`). A Cloudflare (Workers) roda `node build.mjs` e publica a pasta `dist`, conforme o `wrangler.jsonc`.

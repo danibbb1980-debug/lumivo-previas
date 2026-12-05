@@ -1,0 +1,8 @@
+{
+  "name": "lumivo-previas",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs"
+  }
+}
